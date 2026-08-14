@@ -1,7 +1,7 @@
-groq
-tavily
 fastapi
 uvicorn
 requests
 python-dotenv
 openai
+groq
+tavily
